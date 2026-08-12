@@ -1,0 +1,13 @@
+┌───────────┬──────────────────┬───────────────────────┬───────────────────────────┐
+│ NAMESPACE │       NAME       │      TARGET PORT      │            URL            │
+├───────────┼──────────────────┼───────────────────────┼───────────────────────────┤
+│ default   │ postgres-service │ postgres-service/5432 │ http://192.168.49.2:32081 │
+└───────────┴──────────────────┴───────────────────────┴───────────────────────────┘
+* Opening service default/postgres-service in default browser...
+[ERROR error_support::handling] remote-settings-unexpected: JSON Error: missing field `last_modified` at line 1 column 7768
+[ERROR error_support::handling] suggest-unexpected: Error from Remote Settings: Remote settings error: JSON Error: missing field `last_modified` at line 1 column 7768
+[ERROR error_support::handling] suggest-unexpected: Error executing SQL: interrupted (context: <none>)
+libva info: VA-API version 1.22.0
+libva info: Trying to open /usr/lib/x86_64-linux-gnu/dri/iHD_drv_video.so
+libva info: Found init function __vaDriverInit_1_22
+libva info: va_openDriver() returns 0

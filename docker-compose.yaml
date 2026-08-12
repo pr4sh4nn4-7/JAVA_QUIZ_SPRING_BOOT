@@ -1,0 +1,22 @@
+services:
+  java-app:
+    build:
+      context: ./
+      dockerfile: Dockerfile
+    ports:
+      - "8080:8080"
+    depends_on:
+      - postgres
+    container_name: java-quiz
+
+  postgres:
+    image: postgres:18
+    expose:
+      - "5432"
+    env_file:
+      - ./env/.env
+    volumes:
+      - data:/var/lib/postgresql
+    container_name: java-postgres
+volumes:
+  data:

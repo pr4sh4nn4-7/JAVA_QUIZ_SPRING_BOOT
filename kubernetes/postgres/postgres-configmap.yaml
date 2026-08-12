@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: postgres-env
+  namespace: default
+data:
+  DB_USER: <your_db_user>
+  DB_PASS: <your_db_pass>
+  DB_NAME: <your_db_name>
+---
